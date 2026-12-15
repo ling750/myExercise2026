@@ -393,15 +393,15 @@ The `src/W09` folder contains the file input and output examples (Chapter 7, Fil
 
 Week 09 videos (Programming Essentials)
 ---------------------------------------
-Planned for Sat 5 Dec 2026. Links are added when the videos are published.
+Pull first (VS Code: Source Control > ... > Pull, or `git pull`), then open the file shown in the corner of the video. Published Sat 5 Dec 2026. W09E24 is for self-study.
 
 | Video | Files used | Try it answer (try first) |
 |---|---|---|
-| #41 Why Files? Writing Your First Text File | W09E01 to W09E05 | W09E27 |
-| #42 Reading Text Files: Lines, Numbers and CSV | W09E06 to W09E09 | W09E28 |
-| #43 Buffered I/O, try-with-resources and File Methods | W09E10 to W09E13 | W09E29 |
-| #44 Binary Files: Saving and Loading Data | W09E14 to W09E18 | W09E30 |
-| #45 The File Class, Modern Files API and an AI Check | W09E19 to W09E23, W09E25 (AI agent: the bug), W09E26 (the fix) | W09E31 |
+| [#41 Why Files? Writing Your First Text File](https://youtu.be/Zj7wih5RyfU) | W09E01 to W09E05 | W09E27 |
+| [#42 Reading Text Files: Lines, Numbers and CSV](https://youtu.be/vkb5lmU9V4Q) | W09E06 to W09E09 | W09E28 |
+| [#43 Buffered I/O, try-with-resources and File Methods](https://youtu.be/C15FC774Blo) | W09E10 to W09E13 | W09E29 |
+| [#44 Binary Files: Saving and Loading Data](https://youtu.be/jUVzYMYmkUk) | W09E14 to W09E18 | W09E30 |
+| [#45 The File Class, Modern Files API and an AI Check](https://youtu.be/TjCQad-4zZc) | W09E19 to W09E23, W09E25 (AI agent: the bug), W09E26 (the fix) | W09E31 |
 
 
 Summary of Week 10 (W10)
@@ -436,16 +436,16 @@ The `src/W10` folder contains the class examples (Chapter 8, Class), in the same
 
 Week 10 videos (Programming Essentials)
 ---------------------------------------
-Planned for Sat 12 Dec 2026. Links are added when the videos are published.
+Pull first (VS Code: Source Control > ... > Pull, or `git pull`), then open the file shown in the corner of the video. Published Sat 12 Dec 2026. W10E22 is for self-study.
 
 | Video | Files used | Try it answer (try first) |
 |---|---|---|
-| #46 Classes and Objects | W10E01 to W10E04 | W10E25 |
-| #47 Constructors and this | W10E05, W10E06, W10Parcel and W10E10 | W10E26 |
-| #48 Encapsulation: private, Getters, Setters, toString and equals | W10E07 to W10E09 | W10E27 |
-| #49 static and Method Overloading | W10E11 to W10E13 | W10E28 |
-| #50 Objects Working Together: Arrays, Methods and Files | W10E14 to W10E17 | W10E29 |
-| #51 Wrapper Classes, Records and an AI Check | W10E18 to W10E20, W10E23 (AI agent: the bug), W10E24 (the fix) | W10E30 |
+| [#46 Classes and Objects](https://youtu.be/AQymr6ctzr8) | W10E01 to W10E04 | W10E25 |
+| [#47 Constructors and this](https://youtu.be/bLsP2-ZklwY) | W10E05, W10E06, W10Parcel and W10E10 | W10E26 |
+| [#48 Encapsulation: private, Getters, Setters, toString and equals](https://youtu.be/aibFr3haoOU) | W10E07 to W10E09 | W10E27 |
+| [#49 static and Method Overloading](https://youtu.be/zj25RXOnkdY) | W10E11 to W10E13 | W10E28 |
+| [#50 Objects Working Together: Arrays, Methods and Files](https://youtu.be/f1zPFtvpefo) | W10E14 to W10E17 | W10E29 |
+| [#51 Wrapper Classes, Records and an AI Check](https://youtu.be/Zsk8ND2_dAU) | W10E18 to W10E20, W10E23 (AI agent: the bug), W10E24 (the fix) | W10E30 |
 
 Summary of Week 11 (W11)
 -------------------------
